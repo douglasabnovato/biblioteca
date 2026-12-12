@@ -1,6 +1,6 @@
 # ADR-05: Aceitar os alertas de desenvolvimento do Dependabot
 
-- **Status:** Aceita; a substituir quando a `main` receber o pytest 9.2.0 (#20, na `feature/2026-11-18` desde 18/11/2026)
+- **Status:** Encerrada em 19/11/2026: o PR #32 levou o pytest 9.2.0 (#20) à `main`, e os 2 alertas ficaram `fixed` (conferido em 11/12/2026: 0 abertos). Antes: aceita, a substituir quando a `main` recebesse o pytest 9.2.0.
 - **Data:** 16/11/2026
 - **Origem:** ordem do responsável repassada pelo DG líder em 16/11/2026:
 
