@@ -44,7 +44,7 @@ O job `tela` do CI sobe o app com `streamlit run app.py` e roda `tela/test_tela.
 
 ## Histórico
 
-- 19/11/2026: o PR #32 levou à `main` o pytest 9.2.0 (#20), as versões fixas do teste de tela (#21) e o card sem âncora (#19); run 44526740016 verde (24 passed e 13 passed). Os 2 alertas do Dependabot ficaram `fixed` às 12h55, e a ADR-05 foi encerrada. Texto revisto em 11/12/2026 (#33). Resumo e Finalizado não mudam.
+- 19/11/2026: o PR #32 levou à `main` o pytest 9.2.0 (#20), as versões fixas do teste de tela (#21) e o card sem âncora (#19); run 44526740016 verde (24 passed e 13 passed). Os 2 alertas do Dependabot ficaram `fixed` às 12h55 UTC (09h55 de Brasília), e a ADR-05 foi encerrada. Texto revisto em 11/12/2026 (#33). Resumo e Finalizado não mudam.
 
 - 18/11/2026: triagem das issues pela regra de 18/11 da engenharia. Na `feature/2026-11-18`: título do card sem âncora (#19), versões do teste de tela fixas (#21) e pytest 9.2.0 com `pip-audit` das dependências de teste (#20). Resumo e Finalizado não mudam.
 - 16/11/2026, 14h38: ordem do responsável ("Regra geral por ADR"). Os 2 alertas do `pytest` ficam aceitos na ADR-05, porque o `pytest` não vai para o app no ar. O critério 9 volta a "Atende"; Resumo de 9 para 10 de 10; Finalizado de "não" para "sim".
