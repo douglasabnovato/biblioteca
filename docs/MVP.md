@@ -48,7 +48,7 @@ O job `tela` do CI sobe o app com `streamlit run app.py` e roda `tela/test_tela.
 
 - 18/11/2026: triagem das issues pela regra de 18/11 da engenharia. Na `feature/2026-11-18`: título do card sem âncora (#19), versões do teste de tela fixas (#21) e pytest 9.2.0 com `pip-audit` das dependências de teste (#20). Resumo e Finalizado não mudam.
 - 16/11/2026, 14h38: ordem do responsável ("Regra geral por ADR"). Os 2 alertas do `pytest` ficam aceitos na ADR-05, porque o `pytest` não vai para o app no ar. O critério 9 volta a "Atende"; Resumo de 9 para 10 de 10; Finalizado de "não" para "sim".
-- 16/11/2026: o responsável ligou os alertas do Dependabot (#24). A leitura das 12h01 deu 2 alertas do `pytest`, sem correção fora da versão 9. O critério 9 segue Parcial, agora por esses alertas (#27), e o Finalizado passou de "sim" para "não".
+- 16/11/2026: o responsável ligou os alertas do Dependabot (#24). A leitura das 12h01 de Brasília (15h01 UTC) deu 2 alertas do `pytest`, sem correção fora da versão 9. O critério 9 segue Parcial, agora por esses alertas (#27), e o Finalizado passou de "sim" para "não".
 
 ### Tabela de 09/11/2026 (ciclo de 07/11/2026)
 
