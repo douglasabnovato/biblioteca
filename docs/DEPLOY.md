@@ -88,7 +88,7 @@ No Windows sem caminhos longos (#12), criar a venv numa pasta de caminho curto (
 
 - O app dorme depois de um tempo sem visita; quem chega vê "This app has gone to sleep" e clica para acordar (cerca de 1 minuto).
 - Cerca de 1 GB de memória: sobra para este catálogo.
-- A capa `assets/freeguy.jpg` tem 4,7 MB e vai embutida em base64; a primeira carga fica mais lenta. Medir o desempenho não se aplica em N1.
+- As capas vão embutidas em base64 na página, por isso cada uma tem até 300 KB (conferido em `tests/test_backend.py`). Medir o desempenho não se aplica em N1.
 
 ## 7. Fontes
 
