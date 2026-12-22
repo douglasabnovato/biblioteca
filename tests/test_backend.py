@@ -1,5 +1,6 @@
 """Testes da camada de dados, do script de carga e do HTML dos cards."""
 import json
+from pathlib import Path
 
 import pytest
 
@@ -14,6 +15,13 @@ def db(tmp_path_factory):
     caminho = tmp_path_factory.mktemp("db") / "teste.db"
     popular(carregar(), caminho)
     return caminho
+
+
+def test_capas_tem_ate_300_kb():
+    """As capas vão em base64 dentro da página: uma capa pesada atrasa a primeira carga (#22)."""
+    capas = [f for f in (Path(__file__).resolve().parent.parent / "assets").iterdir() if f.is_file()]
+    assert len(capas) >= 30
+    assert [(f.name, f.stat().st_size) for f in capas if f.stat().st_size > 300_000] == []
 
 
 def test_normalizar_remove_acentos():
